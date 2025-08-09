@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_list_category">
+    <sys_ux_list_category action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <configuration display_value="Manager">abfc0bfc28932210a5e4258ee67063a3</configuration>
+        <description>manager list</description>
+        <order>100</order>
+        <sys_class_name>sys_ux_list_category</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>27fc0bfc0993221028666a4da9120aa3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Team requests</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_list_category_27fc0bfc0993221028666a4da9120aa3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:18</sys_updated_on>
+        <title>Team requests</title>
+    </sys_ux_list_category>
+</record_update>

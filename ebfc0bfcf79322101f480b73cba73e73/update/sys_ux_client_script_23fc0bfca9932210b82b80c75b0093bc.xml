@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="design test">73fc0bfcdd9322104003e272105609e8</macroponent>
+        <name>Refresh data broker</name>
+        <preset/>
+        <required_translations>[ ]</required_translations>
+        <script><![CDATA[/**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ */
+function handler({api, event, helpers, imports}) {
+    
+    if (event.payload.name !== 'refresh') {
+        return;
+    }
+    if (!event.payload.value) {
+        return;
+    }
+
+    api.data.evam_recent_requests.refresh();
+    api.data.evam_all_requests.refresh();
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+        <sys_id>23fc0bfca9932210b82b80c75b0093bc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Refresh data broker</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_client_script_23fc0bfca9932210b82b80c75b0093bc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        <target/>
+        <type/>
+    </sys_ux_client_script>
+</record_update>

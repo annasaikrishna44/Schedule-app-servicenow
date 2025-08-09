@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>ecttoFilters</name>
+        <page display_value="Schedule App workspace">440d4bfceb932210f4f31d8573c7a9ec</page>
+        <required_translations>[]</required_translations>
+        <route/>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>2bfc0bfc43932210e0c0bd7f68e9e390</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ecttoFilters</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_page_property_2bfc0bfc43932210e0c0bd7f68e9e390</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:13</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1782263_schedu_0.440d4bfceb932210f4f31d8573c7a9ec.root.ecttoFilters</unique_name>
+        <value>status=approved^start_date&lt;=javascript:gs.endOfToday()^end_date&gt;=javascript:gs.beginningOfToday()</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=2bfc0bfc43932210e0c0bd7f68e9e390"/>
+</record_update>

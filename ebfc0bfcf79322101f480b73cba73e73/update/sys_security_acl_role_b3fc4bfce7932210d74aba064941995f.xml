@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:47</sys_created_on>
+        <sys_id>b3fc4bfce7932210d74aba064941995f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>now.x_snc_time_off.portal.x_1782263_schedu_0.employee</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_security_acl display_value="now.x_snc_time_off.portal">37fc4bfccc9322109cdcff4e20352663</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b3fc4bfce7932210d74aba064941995f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:47</sys_updated_on>
+        <sys_user_role display_value="x_1782263_schedu_0.employee" name="x_1782263_schedu_0.employee">880d4bfcf69322109853a84334fe4fed</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

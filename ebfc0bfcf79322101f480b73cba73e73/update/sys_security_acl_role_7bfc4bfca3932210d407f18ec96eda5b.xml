@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:41</sys_created_on>
+        <sys_id>7bfc4bfca3932210d407f18ec96eda5b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1782263_schedu_0_request.work_notes.x_1782263_schedu_0.admin</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_security_acl display_value="x_1782263_schedu_0_request.work_notes">b7fc4bfc19932210af78766e3ae5dc66</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_7bfc4bfca3932210d407f18ec96eda5b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:41</sys_updated_on>
+        <sys_user_role display_value="x_1782263_schedu_0.admin" name="x_1782263_schedu_0.admin">440d4bfca9932210e46fee18ab0c73ed</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

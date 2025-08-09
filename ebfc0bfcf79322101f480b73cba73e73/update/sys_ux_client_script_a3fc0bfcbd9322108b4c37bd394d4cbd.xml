@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_client_script">
+    <sys_ux_client_script action="INSERT_OR_UPDATE">
+        <controller_preset/>
+        <includes/>
+        <macroponent display_value="List">7ffc0bfc46932210d4dacef0401adae5</macroponent>
+        <name>Screen Status Changed Handler</name>
+        <preset/>
+        <required_translations>[ ]</required_translations>
+        <script><![CDATA[
+            /**
+ * @param {params} params
+ * @param {api} params.api
+ * @param {any} params.event
+ * @param {any} params.imports
+ */
+function handler({api, event, helpers, imports}) {
+    const { title, tooltipPreview, primaryItem, secondaryItems, hasUpdate, isDirty, status, screenParams } = event.payload;
+
+    helpers.screen.updateStatus({
+        title,
+        tooltipPreview,
+        primaryItem,
+        secondaryItems,
+        hasUpdate,
+        isDirty,
+        status,
+        screenParams: {
+            table: screenParams && screenParams.table,
+            sysId: screenParams && screenParams.sys_id
+        }
+    });
+}]]></script>
+        <script_api_version>2.0.0</script_api_version>
+        <sys_class_name>sys_ux_client_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+        <sys_id>a3fc0bfcbd9322108b4c37bd394d4cbd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Screen Status Changed Handler</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_client_script_a3fc0bfcbd9322108b4c37bd394d4cbd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        <target/>
+        <type/>
+    </sys_ux_client_script>
+</record_update>

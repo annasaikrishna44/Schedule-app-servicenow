@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_aw_list">
+    <sys_aw_list action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <category display_value="Time Off request">840d4bfc00932210ae01e8402ea86cc1</category>
+        <columns>number,sys_created_on,requested_by,requested_by.department,requested_by.manager,date_submitted,status,active,times_submitted,start_date,end_date,time_off_reason,rejection_reason,comments,work_notes</columns>
+        <condition/>
+        <groups/>
+        <list_attributes/>
+        <order>100</order>
+        <roles/>
+        <sys_class_name>sys_aw_list</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>880d4bfcce93221008193028f13455c0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>All</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_aw_list_880d4bfcce93221008193028f13455c0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:27</sys_updated_on>
+        <table>x_1782263_schedu_0_request</table>
+        <title>All</title>
+        <user/>
+        <workspace display_value="Time Off Request WS">c00d4bfc72932210693647d8c1bf91c1</workspace>
+    </sys_aw_list>
+</record_update>

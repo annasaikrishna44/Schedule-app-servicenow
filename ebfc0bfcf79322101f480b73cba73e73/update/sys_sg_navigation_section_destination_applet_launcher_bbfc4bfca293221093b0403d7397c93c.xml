@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_navigation_section_destination_applet_launcher">
+    <sys_sg_navigation_section_destination_applet_launcher action="INSERT_OR_UPDATE">
+        <applet_launcher display_value="Time Off">f3fc4bfced9322105ce00dae69df3355</applet_launcher>
+        <background_color/>
+        <background_color_variable/>
+        <foreground_color/>
+        <foreground_color_variable/>
+        <icon display_value="Assets icon">0308385b1c003300964f3fc617b23a2e</icon>
+        <image/>
+        <name>Nav section</name>
+        <sys_class_name>sys_sg_navigation_section_destination_applet_launcher</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:33</sys_created_on>
+        <sys_id>bbfc4bfca293221093b0403d7397c93c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Nav section</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_sg_navigation_section_destination_applet_launcher_bbfc4bfca293221093b0403d7397c93c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:33</sys_updated_on>
+    </sys_sg_navigation_section_destination_applet_launcher>
+</record_update>

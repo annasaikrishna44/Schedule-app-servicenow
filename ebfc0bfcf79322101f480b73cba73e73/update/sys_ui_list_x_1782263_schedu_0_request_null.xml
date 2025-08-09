@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_1782263_schedu_0_request" version="2" view="">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>number</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>fffc0bfc419322108a859e10d805adf5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sys_created_on</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>73fc0bfc2b9322106b8353cd6b1dccf7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>requested_by</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>3bfc0bfc4c932210ff88bfd7e29a72f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>requested_by.department</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>3ffc0bfcb89322105a40ac61ac1d5df5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>requested_by.manager</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>4</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>bffc0bfcb8932210c2574e8a958ba1f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>date_submitted</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>77fc0bfc2f932210642a956a476077f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>status</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>6</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>7bfc0bfc8d9322106b5870b31e73faf5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>active</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>fbfc0bfc74932210b047b96309308ef6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>times_submitted</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>8</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>bbfc0bfcf0932210a25fae44ef3e97f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>start_date</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>9</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>37fc0bfcc3932210384c4af3ff58f1f4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>end_date</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>10</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>f3fc0bfc5f932210331adae072a66df5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>time_off_reason</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>11</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>33fc0bfc56932210f1bb5611e2b5b2f5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>rejection_reason</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>12</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>73fc0bfc8e932210c923063e011b7af4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>comments</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>13</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>b7fc0bfc6e932210e7519f96b4783bf5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>work_notes</element>
+            <list_id display_value="x_1782263_schedu_0_request" element="NULL" name="x_1782263_schedu_0_request" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">b3fc0bfc4593221013a5f3338b2f19f6</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>14</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_id>f7fc0bfc8c9322102c05eb19a2492df4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_1782263_schedu_0_request</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-08-09 09:05:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b3fc0bfc4593221013a5f3338b2f19f6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1782263_schedu_0_request</sys_name>
+            <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+            <sys_update_name>sys_ui_list_x_1782263_schedu_0_request_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-08-09 09:05:45</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

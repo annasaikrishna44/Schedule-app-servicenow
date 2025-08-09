@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_action_assignment_action_config">
+    <sys_ux_m2m_action_assignment_action_config action="INSERT_OR_UPDATE">
+        <action_assignment display_value="Decline Modal">cc0d4bfcb69322108f6d59e11428c8b2</action_assignment>
+        <action_configuration display_value="Time Off Record Actions">3bfc0bfc279322100b9ae4d9173e27e7</action_configuration>
+        <sys_class_name>sys_ux_m2m_action_assignment_action_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:20</sys_created_on>
+        <sys_id>2bfc0bfc8f9322100244ce840c12d2a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_m2m_action_assignment_action_config_2bfc0bfc8f9322100244ce840c12d2a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:20</sys_updated_on>
+    </sys_ux_m2m_action_assignment_action_config>
+</record_update>

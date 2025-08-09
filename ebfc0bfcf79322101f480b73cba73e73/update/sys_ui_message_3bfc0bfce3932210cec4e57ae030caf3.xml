@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_message">
+    <sys_ui_message action="INSERT_OR_UPDATE">
+        <application>Time Off Workspace</application>
+        <code/>
+        <commented_message/>
+        <key>approvals by status</key>
+        <language>x_snc_time_off.es</language>
+        <message>aprobaciones por estado</message>
+        <sys_class_name>sys_ui_message</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:37</sys_created_on>
+        <sys_id>3bfc0bfce3932210cec4e57ae030caf3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>approvals by status</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ui_message_3bfc0bfce3932210cec4e57ae030caf3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:37</sys_updated_on>
+    </sys_ui_message>
+</record_update>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_composite_data_m2m_datasource">
+    <sys_ux_composite_data_m2m_datasource action="INSERT_OR_UPDATE">
+        <dataset display_value="Time Off - All Requests">a7fc0bfce2932210c827c336a38dd3b9</dataset>
+        <datasource display_value="Time Off Datasource (by start date)">6bfc0bfcb6932210e035a0427b31e5b9</datasource>
+        <sys_class_name>sys_ux_composite_data_m2m_datasource</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:49</sys_created_on>
+        <sys_id>2ffc0bfc96932210dad1c2673ddd6eb6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_composite_data_m2m_datasource_2ffc0bfc96932210dad1c2673ddd6eb6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:49</sys_updated_on>
+    </sys_ux_composite_data_m2m_datasource>
+</record_update>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ux_page_property">
+    <sys_ux_page_property action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <name>actionConfigId</name>
+        <page display_value="Schedule App workspace">440d4bfceb932210f4f31d8573c7a9ec</page>
+        <required_translations>[]</required_translations>
+        <route display_value="Record">77fc0bfc479322102771d6f27664ffd2</route>
+        <suffix/>
+        <sys_class_name>sys_ux_page_property</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-09 09:05:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>global</sys_domain_path>
+        <sys_id>67fc0bfc53932210ce4f2d89eac22293</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>actionConfigId</sys_name>
+        <sys_package display_value="Schedule App" source="x_1782263_schedu_0">ebfc0bfcf79322101f480b73cba73e73</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Schedule App">ebfc0bfcf79322101f480b73cba73e73</sys_scope>
+        <sys_update_name>sys_ux_page_property_67fc0bfc53932210ce4f2d89eac22293</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-09 09:05:42</sys_updated_on>
+        <type>string</type>
+        <unique_name>x_1782263_schedu_0.440d4bfceb932210f4f31d8573c7a9ec.route.actionConfigId.77fc0bfc479322102771d6f27664ffd2</unique_name>
+        <value>3bfc0bfc279322100b9ae4d9173e27e7</value>
+    </sys_ux_page_property>
+    <sys_translated_text action="delete_multiple" query="documentkey=67fc0bfc53932210ce4f2d89eac22293"/>
+</record_update>
